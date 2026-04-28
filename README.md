@@ -16,7 +16,7 @@ limited to support the closed NVIDIA 390xx or 340xx and lower driver. It still
 might not be impressive to want to use Nouveau, but in the section below you
 can read more reasons for this.
 
-This little utility for Lua should help simplify your reclocking process and
+This little utility for Python 3 should help simplify your reclocking process and
 make it easier. Note that if your GPU does not support reclocking, this utility
 is probably useless for you.
 
@@ -36,7 +36,7 @@ least mesa version 25.2.
 
 ## Installation
 
-You need Git and Lua. The script is compatible with any version of Lua, so it
+You need Git and Python 3. The script is compatible with any version of python3, so it
 should not cause compatibility issues with different distributions:
 
 ```
